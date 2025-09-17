@@ -56,7 +56,7 @@ const lightColors: ColorScheme = {
     input: "#ffffff",
     editInput: "#ffffff",
   },
-  statusBarStyle: "dark-content" as const,
+  statusBarStyle: "light-content",
 };
 
 const darkColors: ColorScheme = {
